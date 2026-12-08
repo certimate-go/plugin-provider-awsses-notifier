@@ -1,0 +1,12 @@
+{
+  "plugin.awsses.name": "Amazon SES",
+  "plugin.awsses.description": "Send email through the Amazon SES API.",
+  "plugin.awsses.access.region": "API region",
+  "plugin.awsses.access.accessKeyId": "Access key ID",
+  "plugin.awsses.access.accessKeyId.help": "Leave the AWS keys blank to use the server’s AWS credential chain.",
+  "plugin.awsses.access.secretAccessKey": "Secret access key",
+  "plugin.awsses.access.sessionToken": "AWS session token",
+  "plugin.awsses.access.from": "Sender address",
+  "plugin.awsses.access.to": "Recipient address",
+  "plugin.awsses.access.senderName": "Sender name"
+}

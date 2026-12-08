@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "awsses",
+  "binary": "awsses.exe",
+  "capability": "notify",
+  "description": "Send email through the Amazon SES API.",
+  "display_name_key": "plugin.awsses.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "awsses",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

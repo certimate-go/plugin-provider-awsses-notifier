@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "awsses",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "region",
+        "valueType": "text",
+        "labelKey": "plugin.awsses.access.region",
+        "required": true
+      },
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.awsses.access.accessKeyId",
+        "extraKey": "plugin.awsses.access.accessKeyId.help"
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.awsses.access.secretAccessKey",
+        "secret": true
+      },
+      {
+        "name": "sessionToken",
+        "valueType": "secret",
+        "labelKey": "plugin.awsses.access.sessionToken",
+        "secret": true
+      },
+      {
+        "name": "from",
+        "valueType": "text",
+        "labelKey": "plugin.awsses.access.from",
+        "required": true
+      },
+      {
+        "name": "to",
+        "valueType": "text",
+        "labelKey": "plugin.awsses.access.to",
+        "required": true
+      },
+      {
+        "name": "senderName",
+        "valueType": "text",
+        "labelKey": "plugin.awsses.access.senderName"
+      }
+    ]
+  }
+}
