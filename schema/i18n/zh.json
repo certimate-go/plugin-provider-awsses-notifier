@@ -1,0 +1,12 @@
+{
+  "plugin.awsses.name": "Amazon SES",
+  "plugin.awsses.description": "通过 Amazon SES API 发送邮件。",
+  "plugin.awsses.access.region": "API 地区",
+  "plugin.awsses.access.accessKeyId": "访问密钥 ID",
+  "plugin.awsses.access.accessKeyId.help": "留空 AWS 密钥可使用服务器的 AWS 凭证链。",
+  "plugin.awsses.access.secretAccessKey": "访问密钥",
+  "plugin.awsses.access.sessionToken": "AWS 会话令牌",
+  "plugin.awsses.access.from": "发件地址",
+  "plugin.awsses.access.to": "收件地址",
+  "plugin.awsses.access.senderName": "发件人名称"
+}
